@@ -10,7 +10,7 @@
 
 ---
 
-> **Comprehensive invoice dataset analysis using Python and pandas: cleaning, transformation, visualization, and business insights.**
+> **Comprehensive invoice dataset analysis using Python and pandas: cleaning, transformation, aggregation, and business insights.**
 
 ---
 
@@ -18,7 +18,7 @@
 
 - **Goal:** Perform deep-dive analytics on invoice data to extract trends, customer segments, and actionable business insights.
 - **Stack:** Python (≥3.8), pandas, unidecode
-- **Focus:** Data cleaning, feature engineering, aggregation, temporal and customer segmentation, advanced visualizations.
+- **Focus:** Data cleaning, feature engineering, aggregation, temporal and customer segmentation.
 
 ---
 
@@ -29,8 +29,7 @@
 - 📈 **Segmentation & Aggregation:** Group and filter by customer, country, and time using advanced pandas operations.
 - ⏱️ **Temporal Analysis:** Examine trends by semester, month, and time slot.
 - 🏅 **VIP & Quartile Segmentation:** Identify top customers and segment by spending.
-- 📊 **Visualization Ready:** Designed for clear insights using charts and heatmaps (visualizations not included in repo).
-- 📦 **Ready-to-Run:** Easy to launch and extend for your own datasets.
+- 📦 **Exercise script:** Sections are meant to be run step by step in an IDE (e.g. Spyder).
 
 ---
 
@@ -39,9 +38,8 @@
 ```
 Invoice_analysis/
 ├── Invoice_analysis.py
-├── README.md
-└── data/
-    └── ventas-por-factura.csv   # (Add manually if missing)
+├── ventas-por-factura.csv
+└── README.md
 ```
 
 ---
@@ -53,18 +51,14 @@ Invoice_analysis/
 git clone https://github.com/Skorpion02/Invoice_analysis.git
 cd Invoice_analysis
 
-# 2. Create the data directory and add your CSV file
-mkdir -p data
-# Place ventas-por-factura.csv into the data/ folder
-
-# 3. Install dependencies
+# 2. Install dependencies
 pip install pandas unidecode
-
-# 4. Run the analysis
-python Invoice_analysis.py
 ```
 
-Or open in Jupyter Notebook/Spyder for step-by-step exploration!
+3. Edit the `pd.read_csv(...)` path in `Invoice_analysis.py` so it points to `ventas-por-factura.csv`.
+4. Run it section by section in Spyder or Jupyter and inspect the resulting DataFrames.
+
+> Note: some later sections reference columns that are not created or are named differently (e.g. `franja_horaria`, `dia_semana`, `Total_pais`) and need fixing before a full run.
 
 ---
 
@@ -73,9 +67,8 @@ Or open in Jupyter Notebook/Spyder for step-by-step exploration!
 1. **Initial Exploration:** Load, inspect, and format the data.
 2. **Feature Engineering:** Add columns for year/month/day, time slots, etc.
 3. **Customer & Country Analysis:** Group by customer/country, identify VIPs.
-4. **Temporal Trends:** Compare sales by semester, time slot, and weekend activity.
+4. **Temporal Trends:** Compare sales by semester and time slot.
 5. **Advanced Segmentation:** Quartiles, top customers, and correlation analysis.
-6. **Visual Insights:** Code ready for charting with your favorite tools.
 
 ---
 
